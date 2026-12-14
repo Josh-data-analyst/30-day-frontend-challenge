@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Student Registration Portal</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+            <label for="fullname">Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g Lionel Andres Messi" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required>
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="********" maxlength="12" minlength="6" pattern="{A}{a}{0-9}" required>
+            (<em>Must contain maximum of 12 characters including a capital letter, small letter, and a number</em>)
+            <br><br>
+            <label for="DOB">Date of Birth:</label>
+            <input type="date" name="DOB" id="DOB" max="2011-12-31" min="2001-01-01" required> 
+            <br><br>
+            <label for="gender">Select Gender:</label>   
+            <input type="radio" name="gender" id="gender" required> Male
+            <input type="radio" name="gender" id="gender" required> Female
+            <br><br><hr><br>
+             <label for="course">Select Course:</label>
+            <select name="course" id="course" required>
+                <option value="None">None</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+            <br><br><hr><br>
+            <em>What are your Interests?!</em>
+            <br>
+           <ul>
+            <li>
+                <label for="interest_1">Swimming</label>
+                <input type="checkbox" name="interest_1" id="interest_1">
+                                <br>
+
+            </li>
+            <li>
+                <label for="interest_2">Drawing</label>
+                <input type="checkbox" name="interest_2" id="interest_2">
+                                <br>
+
+            </li>
+            <li>
+                <label for="interest_3">Playing Football</label>
+            <input type="checkbox" name="interest_3" id="interest_3">
+                        <br>
+        </li>
+        <li>
+                <label for="interest_4">Playing Musical Instruments</label>
+            <input type="checkbox" name="interest_4" id="interest_4">
+                        <br>
+        </li>
+        <li>
+                <label for="interest_5">Reading</label>
+            <input type="checkbox" name="interest_5" id="interest_5">
+                        <br>
+        </li>
+           </ul>
+           <br>
+           <label for="interest_6">Any other interests?, type here</label>
+           <br>
+           <textarea name="interest_6" id="interest_6" placeholder="Type here..."></textarea>
+           <br><br><br>
+           <button type="submit">Submit</button>
+           <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+</html>
